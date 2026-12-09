@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.wrangler/
+
+# Local reference archives and temporary review artifacts
+notes/original-base/
+notes/qa/
+notes/analuiza/*-preview.jpg
+tmp/

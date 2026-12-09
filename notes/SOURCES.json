@@ -1,0 +1,128 @@
+{
+  "checked_at": "2026-12-09",
+  "official_sources": [
+    {
+      "url": "https://www.instagram.com/psicologanaluiza/",
+      "access": "read in browser",
+      "verified": [
+        "Nome de exibição: Analuiza Junto | Sua Psicóloga",
+        "CRP 03/27799",
+        "Psicoterapia online e presencial",
+        "WhatsApp vinculado: +55 71 98298-7474",
+        "Threads @psicologanaluiza"
+      ]
+    },
+    {
+      "url": "https://www.threads.com/@psicologanaluiza",
+      "access": "read in browser",
+      "verified": [
+        "Nome e vínculo ao mesmo Instagram"
+      ]
+    },
+    {
+      "url": "https://wa.me/5571982987474",
+      "access": "destination checked without sending a message",
+      "verified": [
+        "Página do WhatsApp para o número oficial vinculado"
+      ]
+    }
+  ],
+  "client_supplied_professional_copy": {
+    "source": "Texto atribuído à própria profissional pelo cliente nesta conversa, em 09/12/2026; não apresentado como verificação independente da web.",
+    "brand": "JUNTO",
+    "name": "Analuiza Junto",
+    "confirmed_services": [
+      "Psicoterapia individual",
+      "Psicoterapia de casal",
+      "Psicoterapia familiar",
+      "Psicoterapia em grupo",
+      "Orientação parental",
+      "Orientação para professores e educadores",
+      "Palestras",
+      "Mentorias para psicólogas"
+    ],
+    "presentation": [
+      "Psicóloga clínica e fundadora da Juntos (marca JUNTO segundo o cliente)",
+      "Escritora",
+      "Escuta cuidadosa, vínculo e conhecimento psicológico orientado por evidências científicas",
+      "Respeito à singularidade de cada pessoa, casal ou família"
+    ]
+  },
+  "photographs": [
+    {
+      "file": "public/assets/analuiza/profissional.webp",
+      "source": "https://www.instagram.com/psicologanaluiza/p/DgQAM39oWU4/",
+      "description": "Retrato de blazer e óculos, publicado em 27/11/2026; inspecionado visualmente.",
+      "original": "notes/analuiza/profissional.jpg"
+    },
+    {
+      "file": "public/assets/analuiza/evento.webp",
+      "source": "https://www.instagram.com/psicologanaluiza/reel/DfEwZRBoPg2/",
+      "description": "Capa pública de reel em evento profissional, publicada em 29/10/2026; inspecionada visualmente. Não é fotografia do consultório.",
+      "original": "notes/analuiza/evento.jpg"
+    }
+  ],
+  "instagram_covers": [
+    {
+      "file": "post-reflexao.webp",
+      "source": "https://www.instagram.com/psicologanaluiza/p/Dgs0sKhErPT/"
+    },
+    {
+      "file": "post-perguntas.webp",
+      "source": "https://www.instagram.com/psicologanaluiza/p/DgqXUa-Eu07/"
+    },
+    {
+      "file": "post-viver.webp",
+      "source": "https://www.instagram.com/psicologanaluiza/p/DgqLMEfkn-o/"
+    }
+  ],
+  "not_confirmed_and_not_claimed": [
+    "Endereço e cidade de atendimento presencial",
+    "Formação e instituições acadêmicas",
+    "Abordagem psicológica específica",
+    "Faixas etárias atendidas",
+    "Preços",
+    "Horários e disponibilidade",
+    "Convênios",
+    "Depoimentos de pacientes"
+  ],
+  "assets_scope": "Uso na cópia local para revisão, conforme solicitação do cliente. Seleção e autorização final de uso devem ser validadas com a profissional antes de eventual publicação. Nenhum retrato foi gerado por IA.",
+  "visual_workflow": {
+    "mode": "preserve",
+    "new_composition": false,
+    "image_generation": "not_applicable",
+    "reason": "Clonagem da composição fornecida pelo usuário, mantendo geometria, animações e responsividade. Apenas conteúdo, fotografias, ícone decorativo e textura foram adaptados."
+  },
+  "brand_reference_documents": [
+    {
+      "path": "Tipografia.pdf",
+      "sha256": "e9f3edb3048f53559ec3b0eb598814631e96db634941c510bee1cdf8f6126986",
+      "pages_reviewed": [
+        1,
+        2
+      ],
+      "title_font_label": "New Astro",
+      "embedded_specimen_font": "NewAstroSoft-Regular (partial PDF subset; not extracted for web use)",
+      "body_font": "Montserrat Medium",
+      "status": "Montserrat 400/500/600 applied; New Astro Soft local face configured, full webfont pending."
+    },
+    {
+      "path": "Paleta de cores.pdf",
+      "sha256": "80fc69254a71687ad6533b15c5e3868fe0844e9e51d52ee7e7a21e1ef6d89265",
+      "pages_reviewed": [
+        1,
+        2,
+        3
+      ],
+      "values": "HEX labels used; some printed RGB values differ from the HEX labels.",
+      "hex": [
+        "#5F6251",
+        "#659EBA",
+        "#D8C9B4",
+        "#F6F2E9",
+        "#D1904A",
+        "#B9775D"
+      ]
+    }
+  ]
+}

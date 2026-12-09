@@ -1,0 +1,124 @@
+{
+  "/assets/analuiza/profissional.webp": {
+    "width": 1328,
+    "height": 1760,
+    "sources": [
+      {
+        "width": 96,
+        "src": "/assets/analuiza/responsive/profissional-96.webp"
+      },
+      {
+        "width": 240,
+        "src": "/assets/analuiza/responsive/profissional-240.webp"
+      },
+      {
+        "width": 480,
+        "src": "/assets/analuiza/responsive/profissional-480.webp"
+      },
+      {
+        "width": 960,
+        "src": "/assets/analuiza/responsive/profissional-960.webp"
+      },
+      {
+        "width": 1328,
+        "src": "/assets/analuiza/responsive/profissional-1328.webp"
+      }
+    ]
+  },
+  "/assets/analuiza/evento.webp": {
+    "width": 720,
+    "height": 1280,
+    "sources": [
+      {
+        "width": 96,
+        "src": "/assets/analuiza/responsive/evento-96.webp"
+      },
+      {
+        "width": 240,
+        "src": "/assets/analuiza/responsive/evento-240.webp"
+      },
+      {
+        "width": 480,
+        "src": "/assets/analuiza/responsive/evento-480.webp"
+      },
+      {
+        "width": 720,
+        "src": "/assets/analuiza/responsive/evento-720.webp"
+      }
+    ]
+  },
+  "/assets/analuiza/post-reflexao.webp": {
+    "width": 1254,
+    "height": 1254,
+    "sources": [
+      {
+        "width": 96,
+        "src": "/assets/analuiza/responsive/post-reflexao-96.webp"
+      },
+      {
+        "width": 240,
+        "src": "/assets/analuiza/responsive/post-reflexao-240.webp"
+      },
+      {
+        "width": 480,
+        "src": "/assets/analuiza/responsive/post-reflexao-480.webp"
+      },
+      {
+        "width": 960,
+        "src": "/assets/analuiza/responsive/post-reflexao-960.webp"
+      },
+      {
+        "width": 1254,
+        "src": "/assets/analuiza/responsive/post-reflexao-1254.webp"
+      }
+    ]
+  },
+  "/assets/analuiza/post-perguntas.webp": {
+    "width": 720,
+    "height": 960,
+    "sources": [
+      {
+        "width": 96,
+        "src": "/assets/analuiza/responsive/post-perguntas-96.webp"
+      },
+      {
+        "width": 240,
+        "src": "/assets/analuiza/responsive/post-perguntas-240.webp"
+      },
+      {
+        "width": 480,
+        "src": "/assets/analuiza/responsive/post-perguntas-480.webp"
+      },
+      {
+        "width": 720,
+        "src": "/assets/analuiza/responsive/post-perguntas-720.webp"
+      }
+    ]
+  },
+  "/assets/analuiza/post-viver.webp": {
+    "width": 1320,
+    "height": 1745,
+    "sources": [
+      {
+        "width": 96,
+        "src": "/assets/analuiza/responsive/post-viver-96.webp"
+      },
+      {
+        "width": 240,
+        "src": "/assets/analuiza/responsive/post-viver-240.webp"
+      },
+      {
+        "width": 480,
+        "src": "/assets/analuiza/responsive/post-viver-480.webp"
+      },
+      {
+        "width": 960,
+        "src": "/assets/analuiza/responsive/post-viver-960.webp"
+      },
+      {
+        "width": 1320,
+        "src": "/assets/analuiza/responsive/post-viver-1320.webp"
+      }
+    ]
+  }
+}

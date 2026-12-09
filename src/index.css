@@ -1,0 +1,937 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@theme {
+  --font-serif: "New Astro Soft", "New Astro", "Montserrat", sans-serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  --brand-olive: #5F6251;
+  --brand-blue: #659EBA;
+  --brand-sand: #D8C9B4;
+  --brand-offwhite: #F6F2E9;
+  --brand-gold: #D1904A;
+  --brand-terracotta: #B9775D;
+
+  --site-gutter: clamp(12px, 2vw, 40px);
+  --site-max-width: 1920px;
+  --section-radius: clamp(20px, 1.8vw, 30px);
+  --hero-orbit-radius: 58px;
+
+  /* Section 03 Editorial Tokens */
+  --bg-offwhite: #F6F2E9;
+  --bg-sand: #EAE3D8;
+  --bg-warm: #D8C9B4;
+  --beige-placeholder: #D8C9B4;
+  --brown-warm: #5F6251;
+  --chocolate: #4B503F;
+  --espresso: #3F4435;
+  --radius-xl: clamp(20px, 1.8vw, 30px);
+  --radius-lg: 22px;
+}
+
+@media (min-width: 385px) {
+  :root { --hero-orbit-radius: 64px; }
+}
+
+@media (min-width: 768px) {
+  :root { --hero-orbit-radius: 100px; }
+}
+
+@layer base {
+  html,
+  body {
+    scroll-behavior: auto;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    overflow-x: clip;
+  }
+
+  /* Avoid iOS input zoom and keep keyboard navigation visible on small screens. */
+  @media (max-width: 767px) {
+    input, select, textarea {
+      font-size: 16px !important;
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid #5F6251;
+    outline-offset: 3px;
+  }
+
+  section[id], #consultorio-topo, #rodape {
+    scroll-margin-top: 64px;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--site-max-width);
+  margin-inline: auto;
+  padding-inline: var(--site-gutter);
+}
+
+/* Smooth settling curve for micro-interactions */
+.ease-editorial {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 3D Flip Card Architecture (cross-browser Y-axis 180deg flip in place) */
+.flip-perspective {
+  perspective: 1400px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.flip-card-inner[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-card-inner {
+    transition-duration: 180ms;
+  }
+}
+
+/* ==========================================================================
+   SEÇÃO 03 — CONHEÇA A ANALUIZA JUNTO (6 MOMENTOS EM FLUXO CONTÍNUO)
+   ========================================================================== */
+.hero-portrait { object-position: 72% 18%; }
+@media (min-width: 768px) { .hero-portrait { left: auto; right: 0; width: 60%; object-position: 50% 25%; mask-image: linear-gradient(to right, transparent, #000 18%); -webkit-mask-image: linear-gradient(to right, transparent, #000 18%); } }
+
+.about-doctor-section {
+  position: relative;
+  width: 100%;
+  background-color: var(--bg-offwhite);
+}
+
+.about-doctor-section .cinematic-scroll-track {
+  position: relative;
+  width: 100%;
+  height: 800vh;
+}
+
+.about-doctor-section .cinematic-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--bg-offwhite);
+  perspective: 1400px;
+}
+
+.about-doctor-section .stage-world {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.about-doctor-section .line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.06em;
+}
+
+.about-doctor-section .line-inner {
+  display: block;
+  will-change: transform, opacity;
+}
+
+/* Momento 01 */
+.about-doctor-section .act1-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.about-doctor-section .act1-portrait-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 54vw;
+  height: 86vh;
+  max-height: 940px;
+  transform: translate(-22%, -50%);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: var(--beige-placeholder);
+  will-change: transform, width, height, border-radius;
+}
+
+.about-doctor-section .act1-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  display: block;
+  transform: scale(1.08);
+  will-change: transform;
+}
+
+.about-doctor-section .act1-contrast-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 16% 84%,
+    rgba(36, 24, 17, 0.58) 0%,
+    rgba(36, 24, 17, 0.25) 36%,
+    rgba(36, 24, 17, 0) 65%
+  );
+  pointer-events: none;
+}
+
+.about-doctor-section .act1-typo-dark {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+}
+
+.about-doctor-section .act1-typo-light {
+  position: absolute;
+  inset: 0;
+  z-index: 14;
+  will-change: clip-path;
+}
+
+.about-doctor-section .act1-title-pos {
+  position: absolute;
+  left: clamp(1.75rem, 5vw, 6rem);
+  bottom: clamp(2.5rem, 9vh, 6.5rem);
+  will-change: transform;
+}
+
+.about-doctor-section .act1-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(4.4rem, 9.6vw, 10.2rem);
+  line-height: 0.93;
+  letter-spacing: -0.03em;
+}
+
+.about-doctor-section .act1-display em {
+  font-style: italic;
+  padding-right: 0.06em;
+}
+
+.about-doctor-section .tone-dark {
+  color: var(--espresso);
+}
+
+.about-doctor-section .tone-light {
+  color: var(--bg-offwhite);
+}
+
+/* Momentos 02 & 03 */
+.about-doctor-section .act23-photo-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.about-doctor-section .act2-portrait-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 94vw;
+  height: 90vh;
+  transform: translate(-50%, -50%);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: var(--beige-placeholder);
+  will-change: transform, width, height, clip-path, opacity;
+}
+
+.about-doctor-section .act2-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  display: block;
+  transform: scale(1.14);
+  will-change: transform;
+}
+
+.about-doctor-section .portal-curtain-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+}
+
+.about-doctor-section .portal-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.about-doctor-section .portal-solid-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 5vw;
+  z-index: 26;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.about-doctor-section .portal-solid-phrase {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 6.4vw, 6.8rem);
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  color: var(--espresso);
+}
+
+.about-doctor-section .portal-solid-phrase em {
+  font-style: italic;
+  color: var(--brown-warm);
+}
+
+.about-doctor-section .act3-prof-copy {
+  position: absolute;
+  right: clamp(1.75rem, 5vw, 6rem);
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(41vw, 590px);
+  z-index: 24;
+  pointer-events: none;
+}
+
+.about-doctor-section .act3-statement {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 3.35vw, 3.6rem);
+  line-height: 1.14;
+  letter-spacing: -0.024em;
+  color: var(--espresso);
+}
+
+.about-doctor-section .act3-statement em {
+  font-style: italic;
+  color: var(--brown-warm);
+}
+
+/* Momento 04 */
+.about-doctor-section .act4-philosophy-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(1.75rem, 6vw, 7rem);
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.about-doctor-section .philosophy-morph-box {
+  position: relative;
+  width: 100%;
+  max-width: 1240px;
+  height: clamp(180px, 32vh, 320px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-doctor-section .philo-phrase {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 5.6vw, 6rem);
+  line-height: 1.06;
+  letter-spacing: -0.028em;
+  color: var(--espresso);
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.about-doctor-section .philo-phrase em {
+  font-style: italic;
+  color: var(--brown-warm);
+}
+
+/* Momentos 05 & 06 */
+.about-doctor-section .act56-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+}
+
+.about-doctor-section .act56-portrait-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 94vw;
+  height: 90vh;
+  max-height: 940px;
+  transform: translate(-50%, -50%) scale(0.42);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: var(--beige-placeholder);
+  will-change: transform, width, height, border-radius;
+}
+
+.about-doctor-section .act56-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  display: block;
+  transform: scale(1.18);
+  will-change: transform;
+}
+
+.about-doctor-section .act5-immersive-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(36, 24, 17, 0.28) 0%,
+    rgba(36, 24, 17, 0.48) 52%,
+    rgba(36, 24, 17, 0.62) 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.about-doctor-section .act5-kinetic-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 44;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(3.5rem, 11vh, 7.5rem) clamp(2.2rem, 7vw, 7.5rem);
+  pointer-events: none;
+}
+
+.about-doctor-section .act5-line {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 5.1vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.026em;
+  color: var(--bg-offwhite);
+  max-width: 15ch;
+  will-change: transform, opacity;
+}
+
+.about-doctor-section .act5-line.line-right {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.about-doctor-section .act5-line em {
+  font-style: italic;
+  color: #EEE8DE;
+}
+
+.about-doctor-section .act6-closing-panel {
+  position: absolute;
+  right: clamp(1.75rem, 5vw, 6.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(41vw, 560px);
+  z-index: 46;
+  pointer-events: none;
+}
+
+.about-doctor-section .closing-name {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.85rem, 4.7vw, 5rem);
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+  color: var(--espresso);
+  margin-bottom: 0.9rem;
+}
+
+.about-doctor-section .closing-role-city {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(1.05rem, 1.25vw, 1.22rem);
+  line-height: 1.45;
+  color: var(--chocolate);
+  margin-bottom: 0.35rem;
+}
+
+.about-doctor-section .closing-credentials {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(0.94rem, 1.05vw, 1.05rem);
+  letter-spacing: 0.02em;
+  color: var(--brown-warm);
+  margin-bottom: 2.75rem;
+}
+
+.about-doctor-section .btn-editorial-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 1.22rem 2.55rem;
+  background-color: var(--espresso);
+  color: var(--bg-offwhite);
+  text-decoration: none;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 20px 44px -18px rgba(36, 24, 17, 0.34);
+  will-change: transform;
+  cursor: pointer;
+}
+
+.about-doctor-section .btn-editorial-cta:hover {
+  background-color: var(--brown-warm);
+  box-shadow: 0 24px 48px -16px rgba(125, 86, 60, 0.4);
+}
+
+.about-doctor-section .btn-editorial-cta .cta-arrow {
+  display: inline-block;
+  font-size: 1.05rem;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-doctor-section .btn-editorial-cta:hover .cta-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* Mobile Section 03 Stage Choreography + Reduced Motion Fallback */
+@media (min-width: 769px) {
+  .about-doctor-section .mobile-narrative-flow {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-doctor-section .cinematic-scroll-track {
+    display: block;
+    height: 580svh;
+  }
+
+  .about-doctor-section .cinematic-stage {
+    height: 100svh;
+  }
+
+  .about-doctor-section .act1-portrait-frame {
+    width: calc(100vw - 24px);
+    height: 82svh;
+    max-height: 760px;
+    border-radius: 22px;
+    will-change: transform;
+  }
+
+  .about-doctor-section .act1-title-pos {
+    left: 1.25rem;
+    right: 1.25rem;
+    bottom: 13svh;
+  }
+
+  .about-doctor-section .act1-display {
+    font-size: clamp(3.1rem, 13.4vw, 4.6rem);
+    line-height: 0.94;
+  }
+
+  .about-doctor-section .act2-portrait-frame {
+    width: calc(100vw - 24px);
+    height: 82svh;
+    max-height: 760px;
+    border-radius: 22px;
+    will-change: transform, opacity;
+  }
+
+  .about-doctor-section .portal-solid-overlay {
+    padding: 0 1.25rem;
+  }
+
+  .about-doctor-section .portal-solid-phrase {
+    font-size: clamp(2.1rem, 8.8vw, 3.2rem);
+    line-height: 1.06;
+  }
+
+  .about-doctor-section .act3-prof-copy {
+    left: 1.35rem;
+    right: 1.35rem;
+    top: 57svh;
+    width: auto;
+    transform: none;
+    text-align: center;
+  }
+
+  .about-doctor-section .act3-statement {
+    font-size: clamp(1.52rem, 6.3vw, 2.15rem);
+    line-height: 1.16;
+  }
+
+  .about-doctor-section .act4-philosophy-stage {
+    padding: 0 1.35rem;
+  }
+
+  .about-doctor-section .philosophy-morph-box {
+    height: clamp(160px, 28svh, 240px);
+  }
+
+  .about-doctor-section .philo-phrase {
+    font-size: clamp(2.05rem, 8.5vw, 3.1rem);
+    line-height: 1.12;
+  }
+
+  .about-doctor-section .act56-portrait-frame {
+    width: calc(100vw - 24px);
+    height: 82svh;
+    max-height: 760px;
+    border-radius: 22px;
+    will-change: transform;
+  }
+
+  .about-doctor-section .act5-immersive-veil {
+    background: linear-gradient(
+      180deg,
+      rgba(36, 24, 17, 0.54) 0%,
+      rgba(36, 24, 17, 0.28) 46%,
+      rgba(36, 24, 17, 0.68) 100%
+    );
+  }
+
+  .about-doctor-section .act5-kinetic-overlay {
+    padding: 13svh 1.65rem 12svh;
+  }
+
+  .about-doctor-section .act5-line {
+    font-size: clamp(1.85rem, 7.6vw, 2.75rem);
+    line-height: 1.08;
+    max-width: 13ch;
+  }
+
+  .about-doctor-section .act6-closing-panel {
+    left: 1.35rem;
+    right: 1.35rem;
+    top: 54svh;
+    width: auto;
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-doctor-section .closing-name {
+    font-size: clamp(2.15rem, 8.8vw, 3rem);
+    margin-bottom: 0.45rem;
+  }
+
+  .about-doctor-section .closing-role-city {
+    font-size: 0.96rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .about-doctor-section .closing-credentials {
+    font-size: 0.88rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .about-doctor-section .btn-editorial-cta {
+    padding: 0.95rem 1.85rem;
+    font-size: 0.9rem;
+    gap: 0.75rem;
+  }
+
+  /* Mantido oculto por padrão no mobile; exibido apenas em prefers-reduced-motion */
+  .about-doctor-section .mobile-narrative-flow {
+    display: none;
+    flex-direction: column;
+    gap: 4.5rem;
+    padding: 3.5rem 1.35rem 5rem;
+    background-color: var(--bg-offwhite);
+  }
+
+  .about-doctor-section .m-hero-opening {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  .about-doctor-section .m-hero-name {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(3.2rem, 13.5vw, 4.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: var(--espresso);
+  }
+
+  .about-doctor-section .m-hero-name em {
+    font-style: italic;
+  }
+
+  .about-doctor-section .m-photo-card {
+    position: relative;
+    width: 100%;
+    height: 68svh;
+    min-height: 410px;
+    max-height: 580px;
+    border-radius: 22px;
+    overflow: hidden;
+    background-color: var(--beige-placeholder);
+  }
+
+  .about-doctor-section .m-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 14%;
+    display: block;
+  }
+
+  .about-doctor-section .m-editorial-quote {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(2.35rem, 9.5vw, 3.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: var(--espresso);
+  }
+
+  .about-doctor-section .m-editorial-quote em {
+    font-style: italic;
+    color: var(--brown-warm);
+  }
+
+  .about-doctor-section .m-prof-statement {
+    font-family: var(--font-serif);
+    font-size: clamp(1.85rem, 7.2vw, 2.35rem);
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: var(--espresso);
+  }
+
+  .about-doctor-section .m-prof-statement em {
+    font-style: italic;
+    color: var(--brown-warm);
+  }
+
+  .about-doctor-section .m-philosophy-seq {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2.5rem 1.4rem;
+    border-radius: 22px;
+    background-color: var(--bg-sand);
+  }
+
+  .about-doctor-section .m-philo-item {
+    font-family: var(--font-serif);
+    font-size: clamp(1.9rem, 7.6vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.022em;
+    color: var(--espresso);
+  }
+
+  .about-doctor-section .m-philo-item em {
+    font-style: italic;
+    color: var(--brown-warm);
+  }
+
+  .about-doctor-section .m-immersive-overlay-card {
+    position: relative;
+    width: 100%;
+    height: 74svh;
+    min-height: 450px;
+    border-radius: 22px;
+    overflow: hidden;
+    background-color: var(--beige-placeholder);
+  }
+
+  .about-doctor-section .m-immersive-overlay-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 14%;
+    display: block;
+  }
+
+  .about-doctor-section .m-immersive-veil {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(36, 24, 17, 0.18) 0%, rgba(36, 24, 17, 0.68) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .about-doctor-section .m-immersive-line {
+    font-family: var(--font-serif);
+    font-size: clamp(1.95rem, 7.8vw, 2.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--bg-offwhite);
+  }
+
+  .about-doctor-section .m-immersive-line em {
+    font-style: italic;
+    color: #EEE8DE;
+  }
+
+  .about-doctor-section .m-closing-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-doctor-section .m-closing-name {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 10vw, 3.3rem);
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+    color: var(--espresso);
+    margin-bottom: 0.65rem;
+  }
+
+  .about-doctor-section .m-closing-role {
+    font-family: var(--font-sans);
+    font-size: 1.02rem;
+    color: var(--chocolate);
+    margin-bottom: 0.25rem;
+  }
+
+  .about-doctor-section .m-closing-cred {
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    color: var(--brown-warm);
+    margin-bottom: 1.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-doctor-section .cinematic-scroll-track {
+    display: none !important;
+  }
+
+  .about-doctor-section .mobile-narrative-flow {
+    display: flex !important;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+  }
+}
+
+/* ==========================================================================
+   RODAPÉ EDITORIAL — ÓRBITA FOTOGRÁFICA & ASSINATURA CALIGRÁFICA
+   ========================================================================== */
+@keyframes footerOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.footer-orbit-stage {
+  --footer-orbit-radius: clamp(136px, 38vw, 164px);
+}
+
+@media (min-width: 640px) {
+  .footer-orbit-stage {
+    --footer-orbit-radius: 236px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-orbit-stage {
+    --footer-orbit-radius: 278px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .footer-orbit-stage {
+    --footer-orbit-radius: 306px;
+  }
+}
+
+.footer-orbit-ring {
+  animation: footerOrbitSpin 104s linear infinite;
+  will-change: transform;
+}
+
+.footer-orbit-ring[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+.footer-signature-script {
+  font-family: var(--font-serif);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-orbit-ring {
+    animation: none;
+  }
+}
+
+
+
+/* The supplied primary typeface has an upright geometric design. */
+.font-serif em, .font-serif .italic, .about-doctor-section em,
+.closing-name, .footer-signature-script { font-style: normal; }
+.font-serif { font-weight: 400; }

@@ -1,0 +1,107 @@
+{
+  "checked_at": "2026-12-09",
+  "review": "Revisão sequencial pelo executor; sem revisão independente.",
+  "Compilação": {
+    "status": "pass",
+    "checks": [
+      "Dependências instaladas pelo comando do README: npx --yes bun install --frozen-lockfile",
+      "npm run images:optimize",
+      "npm run lint",
+      "npm run build com prerenderização"
+    ],
+    "warning": "Bundle principal de 528.37 kB, 150.99 kB gzip; aviso não bloqueante do Vite."
+  },
+  "Preview local": {
+    "status": "pass",
+    "url": "http://127.0.0.1:3002/",
+    "http_200_assets": 34,
+    "checked_paths": [
+      "/assets/analuiza/evento.webp",
+      "/assets/analuiza/paper.svg",
+      "/assets/analuiza/post-perguntas.webp",
+      "/assets/analuiza/post-reflexao.webp",
+      "/assets/analuiza/post-viver.webp",
+      "/assets/analuiza/profissional.webp",
+      "/assets/analuiza/responsive/evento-240.webp",
+      "/assets/analuiza/responsive/evento-480.webp",
+      "/assets/analuiza/responsive/evento-720.webp",
+      "/assets/analuiza/responsive/evento-96.webp",
+      "/assets/analuiza/responsive/post-perguntas-240.webp",
+      "/assets/analuiza/responsive/post-perguntas-480.webp",
+      "/assets/analuiza/responsive/post-perguntas-720.webp",
+      "/assets/analuiza/responsive/post-perguntas-96.webp",
+      "/assets/analuiza/responsive/post-reflexao-1254.webp",
+      "/assets/analuiza/responsive/post-reflexao-240.webp",
+      "/assets/analuiza/responsive/post-reflexao-480.webp",
+      "/assets/analuiza/responsive/post-reflexao-96.webp",
+      "/assets/analuiza/responsive/post-reflexao-960.webp",
+      "/assets/analuiza/responsive/post-viver-1320.webp",
+      "/assets/analuiza/responsive/post-viver-240.webp",
+      "/assets/analuiza/responsive/post-viver-480.webp",
+      "/assets/analuiza/responsive/post-viver-96.webp",
+      "/assets/analuiza/responsive/post-viver-960.webp",
+      "/assets/analuiza/responsive/profissional-1328.webp",
+      "/assets/analuiza/responsive/profissional-240.webp",
+      "/assets/analuiza/responsive/profissional-480.webp",
+      "/assets/analuiza/responsive/profissional-96.webp",
+      "/assets/analuiza/responsive/profissional-960.webp",
+      "/assets/fonts/playfair-display-normal-latin.woff2",
+      "/assets/fonts/plus-jakarta-sans-normal-latin.woff2",
+      "/assets/index-BUYSZzvU.css",
+      "/assets/index-Bhjhws3A.js",
+      "/favicon.svg"
+    ],
+    "desktop": "notes/qa/desktop.jpg",
+    "mobile": "notes/qa/mobile.jpg",
+    "viewports_tested": [
+      "1280x720",
+      "390x844",
+      "320x740"
+    ],
+    "horizontal_overflow": false,
+    "browser_errors_or_warnings": []
+  },
+  "Interações": {
+    "status": "pass",
+    "checked": [
+      "Modal: validação de campos vazios e geração de mensagem para psicoterapia de casal",
+      "Formulário: validação dos quatro campos, seleção de orientação parental e preferência sem preferência",
+      "Ambos os links preparados apontam a 5571982987474, incluem dados e modalidade; nenhuma mensagem enviada",
+      "Cartão de psicoterapia de casal: abertura do verso e texto correto",
+      "FAQ desktop: resposta sobre modalidades",
+      "FAQ mobile: resposta sobre online e presencial",
+      "Livro: abertura e virada de página",
+      "Menu mobile: abertura e fechamento"
+    ],
+    "external_send": "not_run, fora do escopo de revisão"
+  },
+  "Independência": {
+    "status": "pass",
+    "git_remote": "none",
+    "original_assets_in_dist": false,
+    "original_contact_in_rendered_html": false,
+    "deployment": "not_run, explicitamente proibido pelo cliente"
+  },
+  "Pendências de conteúdo": [
+    "Endereço presencial",
+    "Horários e valores, se quiser exibi-los",
+    "Formação acadêmica e abordagem específica, se quiser exibi-las",
+    "Logotipo oficial, se disponível",
+    "Revisão final dos textos e fotos pela profissional"
+  ],
+  "brand_revision": {
+    "status": "partial",
+    "palette": "pass; six HEX colours from supplied PDFs applied, derived tones for contrast",
+    "body_font": "pass; self-hosted Montserrat Medium (500), with 400/600 for hierarchy",
+    "title_font": "pending_client_file; New Astro Soft Regular local face configured; explicit Montserrat fallback until full font file is supplied",
+    "build": "pass; npm run lint and npm run build",
+    "responsive": "pass; desktop 1308px and mobile 390px/320px, no horizontal overflow",
+    "console": "no errors or warnings recorded in final browser review",
+    "contrast": "five main pairs checked in notes/brand/contrast.json, all above 4.5:1",
+    "screenshots": [
+      "notes/qa/brand-desktop.jpg",
+      "notes/qa/brand-mobile.jpg"
+    ],
+    "deployment": "not_run"
+  }
+}

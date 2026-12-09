@@ -1,0 +1,37 @@
+[
+  {
+    "foreground": "#5F6251",
+    "background": "#F6F2E9",
+    "role": "texto principal sobre off-white",
+    "contrast": 5.61,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "#303329",
+    "background": "#D8C9B4",
+    "role": "texto escuro sobre areia",
+    "contrast": 7.93,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "#F6F2E9",
+    "background": "#5F6251",
+    "role": "texto claro sobre oliva",
+    "contrast": 5.61,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "#D8C9B4",
+    "background": "#303329",
+    "role": "texto secundário do menu",
+    "contrast": 7.93,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "#5F6251",
+    "background": "#FFFFFF",
+    "role": "placeholder do formulário",
+    "contrast": 6.26,
+    "normal_text_pass": true
+  }
+]
