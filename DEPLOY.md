@@ -29,3 +29,12 @@ Nenhuma variável é obrigatória. Os formulários preparam a mensagem para o Wh
 Verificar homepage, CSS/JS, fontes, fotografias, formulário e FAQ em HTTPS. Conferir o domínio customizado na aba Custom domains e o CNAME correspondente, sem alterar os demais registros. Para recuperar uma versão anterior, selecionar o deployment anteriormente validado deste projeto ou reconstruir um commit anterior e executar o comando acima. A primeira publicação ainda não possui uma versão anterior própria.
 
 Os projetos, repositórios e domínios da Dra. Leilane e de outros sites não são alvos destes comandos. Referências antigas permanecem apenas no arquivo local ignorado `notes/original-base/`.
+
+## Primeira publicação verificada
+
+- Deployment: `98303c0a-a46b-4d20-86a9-0a2db7f19056`.
+- Código publicado: commit `0da7347`.
+- HTTPS no domínio customizado: HTTP 200.
+- 52 arquivos verificados; assets idênticos ao build local.
+- Modal e FAQ conferidos no navegador, sem erros de console.
+- Estado detalhado de domínio/certificado e verificação: `notes/deployment.json`.

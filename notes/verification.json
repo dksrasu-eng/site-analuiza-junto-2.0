@@ -77,10 +77,10 @@
   },
   "Independência": {
     "status": "pass",
-    "git_remote": "none",
+    "git_remote": "https://github.com/dksrasu-eng/site-analuiza-junto-2.0",
     "original_assets_in_dist": false,
     "original_contact_in_rendered_html": false,
-    "deployment": "not_run, explicitamente proibido pelo cliente"
+    "deployment": "Cloudflare Pages: site-analuiza-junto-2-0"
   },
   "Pendências de conteúdo": [
     "Endereço presencial",
@@ -103,5 +103,22 @@
       "notes/qa/brand-mobile.jpg"
     ],
     "deployment": "not_run"
+  },
+  "Publicacao": {
+    "status": "pass",
+    "repository": "https://github.com/dksrasu-eng/site-analuiza-junto-2.0",
+    "url": "https://xn--psiclogaanaluiza-8ub.sued.site/",
+    "cloudflare_project": "site-analuiza-junto-2-0",
+    "https_status": 200,
+    "checked_files": 52,
+    "browser": "Booking modal and FAQ passed; no console errors",
+    "report": "notes/deployment.json",
+    "domain_state": {
+      "xn--psiclogaanaluiza-8ub.sued.site": {
+        "status": "active",
+        "verification": "active",
+        "validation": "active"
+      }
+    }
   }
 }
